@@ -409,4 +409,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Abhishek21140/leetcode/tree/master/0416-partition-equal-subset-sum) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Abhishek21140/leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
